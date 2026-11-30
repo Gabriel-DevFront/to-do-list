@@ -10,7 +10,7 @@ const listaTarefas = document.getElementById('lista-tarefas');
 const botaoTema = document.getElementById('botao-tema');
 
 // Endereço da nossa API
-const API_URL = 'http://localhost:3000/api/tarefas';
+const API_URL = 'https://lista-tarefas-api-y6gu.onrender.com/api/tarefas';
 
 // Armazena o ID da tarefa que está sendo editada
 let tarefaEmEdicao = null;
